@@ -1,7 +1,5 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
-  <PropertyGroup>
-  </PropertyGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\ShopSphere.BuildingBlocks.Application\ShopSphere.BuildingBlocks.Application.csproj" />

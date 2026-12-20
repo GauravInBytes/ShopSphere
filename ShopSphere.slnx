@@ -13,4 +13,7 @@
   <Folder Name="/src/Host/">
     <Project Path="src/Host/ShopSphere.Host/ShopSphere.Host.csproj" />
   </Folder>
+  <Folder Name="/src/Modules/">
+    <Project Path="src/Modules/Identity/ShopSphere.Modules.Identity/ShopSphere.Modules.Identity.csproj" Id="e1c4edc6-8fe6-4806-a75e-32b370048ff4" />
+  </Folder>
 </Solution>
