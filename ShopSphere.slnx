@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+  </Folder>
+  <Folder Name="/src/" />
+  <Folder Name="/src/BuildingBlocks/">
+    <Project Path="src/BuildingBlocks/ShopSphere.BuildingBlocks.Application/ShopSphere.BuildingBlocks.Application.csproj" />
+    <Project Path="src/BuildingBlocks/ShopSphere.BuildingBlocks.Domain/ShopSphere.BuildingBlocks.Domain.csproj" />
+    <Project Path="src/BuildingBlocks/ShopSphere.BuildingBlocks.Infrastructure/ShopSphere.BuildingBlocks.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Host/">
+    <Project Path="src/Host/ShopSphere.Host/ShopSphere.Host.csproj" />
+  </Folder>
+</Solution>

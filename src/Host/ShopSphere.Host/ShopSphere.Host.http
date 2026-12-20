@@ -1,0 +1,6 @@
+@ShopSphere.Host_HostAddress = http://localhost:5095
+
+GET {{ShopSphere.Host_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
